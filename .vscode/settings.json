@@ -1,0 +1,8 @@
+{
+    "appService.zipIgnorePattern": [
+        "node_modules{,/**}",
+        ".vscode{,/**}"
+    ],
+    "appService.defaultWebAppToDeploy": "/subscriptions/f07bf6bf-972b-409b-bc0a-f73bebace78c/resourceGroups/k3-rg/providers/Microsoft.Web/sites/k3-backend-api-123",
+    "appService.deploySubpath": "."
+}
